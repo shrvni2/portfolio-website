@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "A modern and fully responsive portfolio website",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "gulp build",
+    "watch": "gulp watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.2.3",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^5.1.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-uglify": "^3.0.2",
+    "live-server": "^1.2.2",
+    "sass": "^1.54.9"
+  },
+  "devDependencies": {
+    "gulp-sass": "^5.1.0"
+  }
+}
